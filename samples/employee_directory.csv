@@ -1,0 +1,9 @@
+employee_id,name,department,email
+E-101,Asha Rao,Engineering,asha@example.com
+E-102,Dev Patel,Design,dev@example.com
+E-103,Mira Shah,Operations,mira.example.com
+E-104,Arjun Das,Sales,arjun@example.com
+E-104,Leena Paul,Engineering,leena@example.com
+E-106,Kabir Roy,,kabir@example.com
+E-107,Sara Ali,Design,sara@example.com
+E-108,Neel Jain,Operations,neel@example.com
